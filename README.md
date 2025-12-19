@@ -133,7 +133,7 @@ This project is built as a recruitment assignment.
 
 ## 👤 Author
 
-**Gattikownsi**
+**Gattikowsik**
 - GitHub: [@Gattikowsik](https://github.com/Gattikowsik)
 
 ## 🙏 Acknowledgments
